@@ -236,6 +236,13 @@ export const shows: Show[] = [
     location: "6550 W. Lake Ave, South Jordan UT · 7:10 – 9:00 PM",
     endTime: "21:00",
   },
+  {
+    date: "2027-01-08",
+    dateLabel: "Jan 8",
+    venue: "Uinta Brewing",
+    location: "1722 Fremont Dr., Salt Lake City, UT 84104 · 7:00 – 9:00 PM",
+    endTime: "21:00",
+  },
 ];
 
 function localTodayISO(now = new Date()) {
