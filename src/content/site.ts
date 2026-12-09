@@ -243,6 +243,55 @@ export const shows: Show[] = [
     location: "1722 Fremont Dr., Salt Lake City, UT 84104 · 7:00 – 9:00 PM",
     endTime: "21:00",
   },
+  {
+    date: "2027-01-24",
+    dateLabel: "Jan 24",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 5:30 – 7:30 PM",
+    endTime: "19:30",
+  },
+  {
+    date: "2027-03-19",
+    dateLabel: "Mar 19",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 6:30 – 8:30 PM",
+    endTime: "20:30",
+  },
+  {
+    date: "2027-05-06",
+    dateLabel: "May 6",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 6:30 – 8:30 PM",
+    endTime: "20:30",
+  },
+  {
+    date: "2027-06-11",
+    dateLabel: "Jun 11",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 6:30 – 8:30 PM",
+    endTime: "20:30",
+  },
+  {
+    date: "2027-08-22",
+    dateLabel: "Aug 22",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 5:30 – 7:30 PM",
+    endTime: "19:30",
+  },
+  {
+    date: "2027-10-29",
+    dateLabel: "Oct 29",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 6:30 – 8:30 PM",
+    endTime: "20:30",
+  },
+  {
+    date: "2027-11-19",
+    dateLabel: "Nov 19",
+    venue: "Slackwater Pizzeria",
+    location: "10290 S State St, Sandy, UT 84070 · 6:30 – 8:30 PM",
+    endTime: "20:30",
+  },
 ];
 
 function localTodayISO(now = new Date()) {
