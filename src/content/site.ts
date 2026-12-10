@@ -19,6 +19,8 @@ import liveDlcQuarters2Video from "@/assets/media/live-dlc-quarters-2.mp4";
 import liveDlcQuarters2Poster from "@/assets/media/live-dlc-quarters-2-poster.jpg";
 import liveDlcQuarters3Video from "@/assets/media/live-dlc-quarters-3.mp4";
 import liveDlcQuarters3Poster from "@/assets/media/live-dlc-quarters-3-poster.jpg";
+import liveDlcQuarters4Video from "@/assets/media/live-dlc-quarters-4.mp4";
+import liveDlcQuarters4Poster from "@/assets/media/live-dlc-quarters-4-poster.jpg";
 import { routes } from "@/lib/routes";
 
 /** Central duo copy, links, and EPK content — update as you get assets from the band. */
@@ -367,6 +369,14 @@ export const mediaVideos = [
     title: "Bad Moon Rising",
     alt: "Sawdust & Strings performing Bad Moon Rising live at DLC at Quarters — Rick Kondoff on electric guitar and Pride Alldredge on acoustic guitar.",
     downloadName: "sawdust-and-strings-live-dlc-quarters-2.mp4",
+    portrait: true,
+  },
+  {
+    src: liveDlcQuarters4Video,
+    poster: liveDlcQuarters4Poster,
+    title: "Turn the Page",
+    alt: "Sawdust & Strings performing Bob Seger's Turn the Page live at DLC at Quarters — Rick Kondoff on electric guitar and Pride Alldredge on acoustic guitar.",
+    downloadName: "sawdust-and-strings-live-dlc-quarters-4.mp4",
     portrait: true,
   },
   {
